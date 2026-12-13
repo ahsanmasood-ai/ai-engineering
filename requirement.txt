@@ -1,0 +1,1 @@
+Admins should connect a data source without contacting support.
